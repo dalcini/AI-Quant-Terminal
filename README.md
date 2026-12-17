@@ -26,3 +26,21 @@ Python, Pandas, NumPy, SciPy, MySQL, Streamlit, Plotly, yFinance, Telegram Bot A
 cd ~/AI_Quant_Terminal
 ./run_pipeline.sh
 streamlit run dashboard/ai_dashboard.py
+**
+## Project Structure**
+
+AI_Quant_Terminal/
+├── data/
+├── src/
+│   ├── ai_data_download.py
+│   ├── load_ai_data.py
+│   ├── ai_analytics.py
+│   ├── load_macro_data.py
+│   ├── sector_comparison.py
+│   ├── tech_eras_comparison.py
+│   ├── alert_system.py
+│   └── options_pricer.py
+├── dashboard/
+│   └── ai_dashboard.py
+├── run_pipeline.sh
+└── requirements.txt
